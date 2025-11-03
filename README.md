@@ -8,9 +8,7 @@ This project is an interactive web dashboard built with Python and Streamlit tha
 
 ## 📸 Screenshots
 
-*(You can drag-and-drop a screenshot of your app here. Just edit this README file and drag your image in!)*
-
-
+<img width="1907" height="901" alt="image" src="https://github.com/user-attachments/assets/13ef637e-e5a7-4675-8976-36f47a18a635" />
 
 ## ✨ Features
 
